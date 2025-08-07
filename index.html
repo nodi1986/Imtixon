@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+</head>
+<body class="light" >
+  <h1 style="font-size: 100px; font-weight: 700; color: dodgerblue; text-align: center;">Mahsulot katalogi</h1>
+<form style="margin-left: 380px; margin-top: 35px; margin-bottom: 50px;" class="form" action="">
+
+    <select id="categorySelect" style="padding: 15px 15px; border-radius: 10px; border: 2px solid black;">
+  <option value="all">Barcha kategoriyalar</option>
+  <option value="men's clothing">men's clothing</option>
+  <option value="jewelery">jewelery</option>
+  <option value="electronics">electronics</option>
+  <option value="women's clothing">women's clothing</option>
+</select>
+
+<select id="sortSelect" style="padding: 15px 15px; border-radius: 10px; border: 2px solid black;">
+  <option value="default">Narx boyicha saralash</option>
+  <option value="asc">O'sish tartibida</option>
+  <option value="desc">Kamayish tartibida</option>
+</select>
+
+
+
+  <input style="padding: 15px 15px; outline: none; border-radius: 10px; border: none;  border: 2px solid black;" class="hg" id="inp" type="text" placeholder="Enter your movie name">
+  <button style="padding: 15px 20px; outline: none; border-radius: 5px; border: none;  border: 2px solid black; " id="input" type="submit">search</button>
+
+</form>
+
+<ul class="flex flex-wrap gap-[40px] justify-between ml-[20px]  " id="wrapper">
+
+
+</ul>
+
+    
+<script src="./main.js"></script>
+
+</body>
+</html>
